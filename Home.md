@@ -19,7 +19,5 @@ For example. below is a **Deep Squad Heat Map**
 Its a Data science style table that does full analytics of all the players in **your team**, cross-referenced against **all **the players in **every team** in a specific league (I'm showing the Antarctica country league). - Complex stuff.sec
 
 
-``
 
-
-x
+~Orville.
