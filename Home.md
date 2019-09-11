@@ -14,8 +14,8 @@ This platform (epldecoder) does some basic things...
 * It output's interesting data in Data science style DataFrame & tables.
 * Behind the scenes, the Data science leverages industry standard Pandas & Numpy code, which makes it highly flexible to  augment the core data set with lots of additional & useful computed data (on-the-fly) that is missing in the overall game experience.
 
-For example. here is a **Deep Squad Analytics Heat Map**.
-Its a table that does full analytics of all the players in **your team**, cross-referenced against **all **the players in **every team** in a specific league (showing the Antarctica country league). - Complex stuff.
+For example. below is a **Deep Squad Heat Map**
+Its a Data science table that does full analytics of all the players in **your team**, cross-referenced against **all **the players in **every team** in a specific league (I'm showing the Antarctica country league). - Complex stuff.
 
 
 
