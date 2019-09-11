@@ -17,7 +17,6 @@ This platform (epldecoder) does some basic things...
 For example. below is a **Deep Squad Heat Map**
 
 Its a Data science style table that does full analytics of all the players in **your team**, cross-referenced against **all **the players in **every team** in a specific league (I'm showing the Antarctica country league). - Complex stuff.sec
-![Deep Squad Heat Map](https://photos.google.com/photo/AF1QipMdtlCEGFQWrBw5Rp8U4xUSGF6XDJgHCo5VmrXt)
 
 
 ~Orville.
