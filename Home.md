@@ -17,7 +17,9 @@ This platform (epldecoder) augments game decision play & does some basic things 
 
 For example. A **Deep Squad Analytical Heat Map**
 ![Deep Team Heat Map](https://github.com/orville-wright/epldecoderwiki/blob/master/heatmap_analytics_1.png)
-This is a Data science table that does full analytics of all the players in **your team**. Those players are then cross-referenced against **all** the players in **every team** within some other league.  (here, I'm showing my team compared to the top 50 teams in the Antarctica country league). - This type of analysis is complex stuff and not available in any apps. I could very easily plot-out a beautiful visual Heat map graphic from this table. 
+This is a Data science table that does full analytics of all the players in **your team**. Those players are then cross-referenced against **all** the players in **every team** within some other league.
+
+* Here, I'm showing my teams 15 playersd (player ID's are the top column labels), compared to the top 50 teams in the **Antarctica country** league). This type of analysis is complex and not available in any game apps. From this tables, I could very easily plot-out a beautiful visual Heat map graphic. 
 
 
 ~Orville.
