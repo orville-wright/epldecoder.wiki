@@ -1,6 +1,6 @@
-Making the decision with games to invest in is a big decision.
+Making the decision which games to play & invest in is an important weekly game-play decision.
 
-You need to take in a lot of data. Most people don't do this and basically go by **Gut feel**.
+You need to take in a lot of data. Most people don't do this and basically go by **Gut feel**. That's rudimentary and not very scientific.
 
 There's a basic STATISTICAL model behind deciding which games to play.
 
