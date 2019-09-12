@@ -26,6 +26,9 @@ Home Advantage is a big factor for all soccer teams. Some teams do exceptionally
 To calculate a home advantage for a team, the following statistical algorithm is applied...
 * Home advantage = (home goals scored - goals conceded at home) / number of home games played in the season
 
+Within the EPL Premiership Fantasy Football data model, there is a hidden data field that is not exposed to game players. This is the Game Difficulty factor. This number is proprietary value that is computed by the EPL game logic for every fixture team match-up. It indicates a **level of difficultly** for each game fixture pairing. My code (epldecoder) easily accesses this value and uses it as an additional data-point with Home Advantage, to compute which games are to top games to invest in.
+
+
 My thesis is that 99.9% of all EPL Fantasy Football game players do not compute this simple factor when making the decision on which fixtures to commit and when...
 * Choosing which players to play in your gameweek team
 * Deciding which players to transfer IN & OUT
